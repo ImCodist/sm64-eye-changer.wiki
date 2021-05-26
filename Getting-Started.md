@@ -43,5 +43,5 @@ Once everything looks good, click OK.
 
 ---
 
-Once you have finished setting up Project 64 & Glide64, you can now use the program.
+Once you have finished setting up Project 64 & Glide64, you can now use the program.\
 Click here to learn HOW TO USE the program.
