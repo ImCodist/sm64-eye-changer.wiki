@@ -1,4 +1,3 @@
-# How To Use
 SM64EC is a easy and quick program to use once you get the hang of it.\
 Here are some common actions you may need to know.
 
