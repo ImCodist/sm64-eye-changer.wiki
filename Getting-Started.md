@@ -9,7 +9,7 @@ One you have done that, you will be asked to install Glide64.\
 If you do not already have Glide64 installed, click YES.
 
 ## Setting Up Project 64 to work with SM64EC
-Project 64 is separated into two commonly used versions, 1.6 & 2.3.\
+Project 64 is separated into two commonly used versions, 1.6 & 2.3.
 
 ### Project 64 v2.3
 Click on Options in the menu bar, then go to Settings...
@@ -43,5 +43,5 @@ Once everything looks good, click OK.
 
 ---
 
-Once you have finished setting up Project 64 & Glide64, you can now use the program.\
+After you have finished setting up Project 64 and Glide64, you can use the program properly!\
 Click here to learn HOW TO USE the program.
