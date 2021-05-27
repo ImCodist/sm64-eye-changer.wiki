@@ -44,4 +44,4 @@ Once everything looks good, click OK.
 ---
 
 After you have finished setting up Project 64 and Glide64, you can use the program properly!\
-Click here to learn HOW TO USE the program.
+Click here to learn [how to use](https://github.com/ImCodist/sm64-eye-changer/wiki/How-To-Use) the program.
