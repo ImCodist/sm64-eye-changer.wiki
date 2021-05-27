@@ -1,4 +1,3 @@
-# Getting Started
 ## First Time Setup
 When opening SM64EC for the first time, you may be greeted with a dialog asking to set your Project 64 directory.\
 Click *OK* and navigate to where the Project 64 executable is stored.
